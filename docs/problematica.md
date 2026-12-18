@@ -60,6 +60,9 @@ Termos-chave da pesquisa. Os marcados com (a confirmar) são a leitura atual das
 - **Controle de valor real** (a confirmar): acompanhar se a entrega gerou valor de fato para o produto, o negócio e o usuário, e não só se a demanda foi fechada.
 - **Shadow AI / BYOAI:** uso de ferramentas de IA que a empresa não forneceu ou não autorizou ("bring your own AI").
 - **Não determinismo:** o mesmo pedido, feito de novo ao mesmo modelo, pode gerar respostas diferentes.
+- **Engenharia de contexto:** trabalho de escolher, limpar e delimitar o que entra no contexto da IA para que ela responda certo e de forma enxuta.
+- **Degradação por contexto longo ("context rot"):** queda de confiabilidade do modelo quando a entrada fica longa ou cheia de conteúdo irrelevante (Chroma, 2025).
+- **Custo de verificação:** esforço humano para checar, validar ou descartar o que a IA produziu.
 - **Discovery:** etapa de investigar o problema antes de propor solução.
 - **Viés de automação:** tendência de dar mais peso ao que a máquina diz do que a outras informações, inclusive ao próprio julgamento (Parasuraman e Manzey, 2010).
 - **Complacência com automação:** confiança excessiva que reduz a vigilância e leva a aceitar o resultado sem checar.
@@ -149,3 +152,41 @@ Cada hipótese vira premissa em três partes: como o autor chegou nela, o que a 
 - GitClear, dados relatados em *AI coding duplication rose*. The New Stack. https://thenewstack.io/ai-coding-duplication-rose/
 - Kirchner, K.; Bolisani, E.; Kassaneh, T. C.; Scarso, E.; Taraghi, N. *Generative AI Meets Knowledge Management: Insights From Software Development Practices*. Knowledge and Process Management, 2025. DOI 10.1002/kpm.70004
 - Mundo RH. *38% dos profissionais usam IA sem aval da empresa*, jul/2026 (sobre o Future of Professionals 2026, Thomson Reuters). https://mundorh.com.br/38-dos-profissionais-usam-ia-sem-aval-da-empresa/
+
+### H3. As pessoas estão cansadas de ler o que a IA gera
+
+**Como o autor chegou nela.** Numa empresa em que trabalhou, foi construída uma ferramenta agêntica de discovery, porque o nicho precisava de respostas que às vezes nem o cliente na ponta sabia, e a empresa não sabia como gerar valor. O sistema lia transcrições, documentos e o próprio sistema já no ar, e gerava milhares de hipóteses para o desenvolvedor avaliar e declarar se eram válidas. Isso gerou um desgaste muito grande. Usando a própria IA, o autor percebeu que, sem delimitar o contexto e configurar o agente, a IA não é sucinta nem direta e gera muito texto na tentativa de explicar, a ponto de soar redundante. Para ele, a maior parte do trabalho dos desenvolvedores hoje é a caça pelo contexto correto, e não só deles, mas de todos que regem o produto. Ele liga isso à H1: a IA quer responder e agradar o usuário sem pesquisar de fato a fundo.
+
+*Caso ilustrativo:* a ferramenta de discovery foi observada numa empresa anterior do autor e não é nomeada aqui.
+
+**O que a literatura sustenta (evidência direta).**
+
+1. *Os modelos aprenderam a escrever mais.* O ajuste por preferência humana (RLHF) costuma deixar as respostas mais longas, e só otimizar o tamanho reproduz a maior parte dos ganhos de "qualidade" medidos; o viés vem dos modelos de recompensa, que se deixam levar pelo comprimento (Singhal et al., 2023). Isso dialoga com a bajulação da H1.
+2. *Supervisionar IA cansa.* Num survey com 1.488 trabalhadores em tempo integral nos EUA, quem precisava supervisionar muito a IA relatou 14% mais esforço mental, 12% mais fadiga mental e 19% mais sobrecarga de informação, além de mais erros e mais intenção de sair do emprego; automatizar tarefas repetitivas sem supervisão constante veio com menos burnout (BCG, publicado na Harvard Business Review; lido via InfoMoney, jun/2026).
+3. *Automatizar transfere para a pessoa a parte mais cansativa.* Quando a máquina faz quase tudo, sobram para o humano tarefas de monitoramento exaustivas e as habilidades dele se desgastam por falta de prática (Bainbridge, 1983). É a forma clássica do caso das milhares de hipóteses para validar.
+4. *Contexto longo e sujo piora a resposta.* Em 18 modelos, a confiabilidade cai à medida que a entrada cresce, mesmo em tarefas simples; um único trecho distrator já piora o resultado, e respostas com só o conteúdo relevante foram bem melhores do que com cerca de 113 mil tokens de conteúdo quase todo irrelevante (Hong, Troynikov e Huber, Chroma, 2025).
+5. *Entender já era a maior parte do trabalho.* Antes da IA generativa, 78 desenvolvedores profissionais gastaram em média cerca de 58% do tempo compreendendo programas, em 3.148 horas de trabalho e 7 projetos reais (Xia et al., 2018). A busca de contexto é anterior à IA; a hipótese é que a IA aumentou o volume a ser compreendido.
+
+**Pesquisas brasileiras.**
+
+- *Área próxima:* um survey com 150 profissionais brasileiros que usam tecnologias da informação no trabalho, replicando um estudo internacional, achou como maiores efeitos negativos a sobrecarga de trabalho e a ambiguidade de papel (Terlizzi et al., FGV EAESP, publicado na Communications of the Association for Information Systems; matéria de nov/2025). O estudo é sobre tecnoestresse em geral, não sobre IA.
+- Não foi encontrada pesquisa brasileira sobre cansaço de leitura ou sobrecarga causados por texto gerado por IA.
+
+**Sobre a Atlassian (Jira).** O autor relata que a Atlassian adotou níveis diferentes de PMs com objetivos distintos para amarrar os contextos sem alucinar o produto. O que foi possível conferir: uma vaga de Head of Product do Jira descreve uma organização com gerentes de PMs e PMs, e coloca entre as responsabilidades do cargo definir o que um agente do Jira sabe, a partir do contexto do Teamwork Graph, e alinhar times para remover trabalho duplicado. Isso mostra camadas de gestão de produto e a preocupação com contexto para agentes, mas **não confirma** que os níveis foram criados para amarrar contextos e evitar alucinação. Fica registrado como relato do autor.
+
+**O que ainda é inferência ou falta pesquisar.**
+
+- Não foi encontrado estudo sobre ferramentas agênticas de discovery que geram grandes volumes de hipóteses para validação humana; a ligação com Bainbridge e com o survey da BCG é inferência por proximidade.
+- "A maior parte do trabalho é caçar contexto" tem base antes da IA (Xia et al.); que a IA aumentou essa caça é hipótese a medir.
+- O survey da BCG é autorrelatado, nos EUA, e foi lido por matéria de terceiros; o estudo de Singhal et al. é pré-print; o Chroma é relatório técnico de empresa, não periódico revisado.
+- Configurar o agente e delimitar o contexto reduzir a verbosidade é uma hipótese testável que o próprio Jirafalis pode medir.
+
+**Referências.**
+
+- Singhal, P.; Goyal, T.; Xu, J.; Durrett, G. *A Long Way to Go: Investigating Length Correlations in RLHF*. arXiv:2310.03716, 2023. https://arxiv.org/abs/2310.03716
+- InfoMoney / Agência O Globo. *Inteligência artificial pode aumentar carga mental e fadiga no trabalho, diz estudo*, 28/06/2026 (sobre survey da BCG na Harvard Business Review). https://www.infomoney.com.br/saude/inteligencia-artificial-pode-aumentar-carga-mental-e-fadiga-no-trabalho-diz-estudo/
+- Bainbridge, L. *Ironies of automation*. Automatica, 19(6), 775–779, 1983.
+- Hong, K.; Troynikov, A.; Huber, J. *Context Rot: How Increasing Input Tokens Impacts LLM Performance*. Chroma, 14/07/2025. https://www.trychroma.com/research/context-rot
+- Xia, X.; Bao, L.; Lo, D.; Xing, Z.; Hassan, A. E.; Li, S. *Measuring Program Comprehension: A Large-Scale Field Study with Professionals*. IEEE Transactions on Software Engineering, 44, 951–976, 2018. https://ink.library.smu.edu.sg/sis_research/3779
+- FGV EAESP. *Impacto da tecnologia no trabalho: pesquisa mostra efeitos na saúde mental e na vida profissional*, 03/11/2025 (sobre Terlizzi et al.). https://eaesp.fgv.br/blog/administracao-de-empresas/impacto-da-tecnologia-no-trabalho-pesquisa-mostra-efeitos-na-saude
+- Atlassian. Vaga *Head of Product, Jira*, consultada em dez/2026. https://www.atlassian.com/company/careers/details/27061

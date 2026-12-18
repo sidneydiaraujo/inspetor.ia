@@ -63,6 +63,10 @@ Termos-chave da pesquisa. Os marcados com (a confirmar) são a leitura atual das
 - **Engenharia de contexto:** trabalho de escolher, limpar e delimitar o que entra no contexto da IA para que ela responda certo e de forma enxuta.
 - **Degradação por contexto longo ("context rot"):** queda de confiabilidade do modelo quando a entrada fica longa ou cheia de conteúdo irrelevante (Chroma, 2025).
 - **Custo de verificação:** esforço humano para checar, validar ou descartar o que a IA produziu.
+- **Cérebro compartilhado** (a confirmar): o conhecimento do produto mantido fora da cabeça de cada pessoa (cards, documentos, repositórios), que todos e a IA consultam como fonte comum.
+- **Falso saber** (a confirmar): a sensação de que o conhecimento registrado está certo e atual quando ele já ficou desatualizado em relação ao produto.
+- **Memória transativa:** sistema pelo qual um grupo codifica, guarda e recupera conhecimento, em que cada membro sabe quem sabe o quê (Wegner et al., 1985).
+- **Dívida de documentação:** problemas de documentação inexistente, inadequada ou incompleta que custam caro depois (Mendes et al., 2019).
 - **Discovery:** etapa de investigar o problema antes de propor solução.
 - **Viés de automação:** tendência de dar mais peso ao que a máquina diz do que a outras informações, inclusive ao próprio julgamento (Parasuraman e Manzey, 2010).
 - **Complacência com automação:** confiança excessiva que reduz a vigilância e leva a aceitar o resultado sem checar.
@@ -190,3 +194,40 @@ Cada hipótese vira premissa em três partes: como o autor chegou nela, o que a 
 - Xia, X.; Bao, L.; Lo, D.; Xing, Z.; Hassan, A. E.; Li, S. *Measuring Program Comprehension: A Large-Scale Field Study with Professionals*. IEEE Transactions on Software Engineering, 44, 951–976, 2018. https://ink.library.smu.edu.sg/sis_research/3779
 - FGV EAESP. *Impacto da tecnologia no trabalho: pesquisa mostra efeitos na saúde mental e na vida profissional*, 03/11/2025 (sobre Terlizzi et al.). https://eaesp.fgv.br/blog/administracao-de-empresas/impacto-da-tecnologia-no-trabalho-pesquisa-mostra-efeitos-na-saude
 - Atlassian. Vaga *Head of Product, Jira*, consultada em dez/2026. https://www.atlassian.com/company/careers/details/27061
+
+### H4. O contexto registrado do produto não acompanha as mudanças e gera "falso saber"
+
+**Como o autor chegou nela.** A ideia é de um "cérebro compartilhado". Hoje as empresas usam ferramentas de gestão de projetos, como o Jira, e montar cards com contexto é algo que a IA faz bem. Mas ela não volta lá para atualizar se algo muda, o que pode gerar uma sensação de falso saber. Não só o Jira: repositórios em geral não são governados, ou não conseguem ser, dependendo da escala. Mesmo um produto feito por um técnico de DevOps com um ETL para isso não é algo fácil de ter, e o autor não conhece um no mercado.
+
+**O que a literatura sustenta (evidência direta).**
+
+1. *Documentação desatualizada é a regra, e ainda assim é usada.* Num survey com 48 profissionais de software, requisitos, especificações e documentos de arquitetura eram os que mais "raramente" eram atualizados quando o sistema mudava; 68% concordaram, em parte ou totalmente, que a documentação está sempre desatualizada; mesmo assim, as especificações eram o tipo de documento mais consultado (Forward e Lethbridge, 2002). É a base empírica mais próxima do "falso saber".
+2. *Manter documentação é tarefa negligenciada.* Um estudo com 878 artefatos sobre documentação (listas de e-mail, Stack Overflow, issues e pull requests) gerou uma taxonomia de problemas e aponta que criar e manter documentação costuma ser negligenciado (Aghajani et al., 2019).
+3. *Times funcionam como memória compartilhada.* A teoria da memória transativa descreve como um grupo guarda conhecimento distribuído entre os membros, com cada um sabendo quem sabe o quê, o que reduz a carga de cada pessoa e amplia o que o grupo sabe (Wegner et al., 1985). O "cérebro compartilhado" do autor é uma memória transativa que agora inclui a IA e as ferramentas.
+
+**Pesquisas brasileiras.**
+
+- *Evidência direta, pequena:* um estudo qualitativo da UNIRIO num time de software de uma grande organização pública de saúde identificou 35 causas, 20 consequências e 15 boas práticas de dívida de documentação; a documentação ruim apareceu mesmo com processos bem definidos, e a cultura da organização pesou na execução deles (Mendes, Cerdeiral e Santos, SBES 2019). Foram 4 entrevistas.
+- Não foi encontrada pesquisa brasileira sobre IA gerando ou mantendo cards e documentação.
+
+**O que já existe no mercado (conferido).** A afirmação do autor de que não conhece um produto assim precisa de ajuste: existem soluções parciais.
+
+- *Swimm:* acopla a documentação ao código e roda como verificação no CI; quando um trecho de código citado muda, a verificação falha e pede revisão, e só casos simples (linhas deslocadas, variável renomeada) são atualizados sozinhos. Cobre só a documentação ligada a trechos de código.
+- *Atlassian Teamwork Graph / Rovo:* camada que liga Jira, Confluence e ferramentas externas (cerca de 100 conectores) como "memória organizacional"; agentes podem gravar relações e atualizar itens. As páginas lidas não descrevem detectar cards ou decisões que ficaram desatualizados.
+
+Recorte da lacuna, como inferência: não foi encontrado produto que governe o conteúdo gerado com IA em todo o fluxo (cards, documentos, conversas e código), detecte quando ele deixou de corresponder ao produto e o retroalimente. Só dois produtos foram verificados; outros (como buscadores corporativos e wikis geradas por IA) ainda precisam ser checados antes de afirmar a lacuna.
+
+**O que ainda é inferência ou falta pesquisar.**
+
+- Que a IA "não volta para atualizar" é observação do autor; não foi encontrado estudo que meça a desatualização de cards ou documentos criados por IA.
+- O survey de Forward e Lethbridge é de 2002, com 48 pessoas, antes da IA generativa; serve para mostrar que o problema é antigo, não para medir o tamanho dele hoje.
+- A aplicação da memória transativa a times com IA é inferência teórica, e um caminho promissor para o mestrado.
+
+**Referências.**
+
+- Forward, A.; Lethbridge, T. C. *The Relevance of Software Documentation, Tools and Technologies: A Survey*. ACM DocEng '02, 2002. https://www.rose-hulman.edu/class/cs/csse375/Resources/DocumentationSurveyPaper.pdf
+- Aghajani, E.; Nagy, C.; Vega-Márquez, O. L.; Linares-Vásquez, M.; Moreno, L.; Bavota, G.; Lanza, M. *Software Documentation Issues Unveiled*. ICSE 2019. https://2019.icse-conferences.org/details/icse-2019-Technical-Papers/49/Software-Documentation-Issues-Unveiled
+- Wegner, D. M.; Giuliano, T.; Hertel, P. *Cognitive interdependence in close relationships*. In: Ickes, W. J. (org.), Compatible and Incompatible Relationships, Springer-Verlag, 1985, p. 253–276.
+- Mendes, L.; Cerdeiral, C.; Santos, G. *Documentation Technical Debt: A Qualitative Study in a Software Development Organization*. SBES 2019. https://sol.sbc.org.br/index.php/sbes/article/view/9365
+- Swimm. *Continuous documentation through continuous integration*. https://swimm.io/blog/continuous-documentation-through-continuous-integration-with-swimm
+- Atlassian. *What is Teamwork Graph*. https://developer.atlassian.com/platform/teamwork-graph/what-is-teamwork-graph/ e *How Atlassian connects your organizational memory across tools, teams, and decisions*, 07/07/2026. https://www.atlassian.com/blog/company-news/closing-the-ai-context-gap

@@ -32,6 +32,16 @@ Existe uma linha tênue entre hipervigilância e gestão de produto. Mas as pró
 
 Como criar uma retroalimentação dos dados do produto se a escalabilidade começou a ser amplificada com várias pessoas evoluindo o produto?
 
+## Solução proposta (ideia, ainda não construída)
+
+> Registrada em 18/12/2026 a pedido do autor. É uma ideia de solução, não uma funcionalidade existente nem um plano de implementação.
+
+Nas palavras do autor: a solução do Jirafalis é ser uma **ferramenta de qualidade atrelada aos contextos de hoje e de ontem**, com um processamento simples. Dentro do Jirafalis, uma ferramenta que **capte os contextos históricos e reconheça rapidamente falhas ou atualizações**.
+
+- **Como fazer:** ainda não definido, de propósito.
+- **Principal desafio previsto:** infraestrutura técnica.
+- **Ligação com a problemática:** responde à questão principal (seção 6) e às lacunas de retroalimentação (H2) e de "falso saber" (H4).
+
 ## 7. Pontos em aberto para ampliar (sugestão)
 
 > Sugestões para trabalhar a problemática. Não são conclusões do autor.

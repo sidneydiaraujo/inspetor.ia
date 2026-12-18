@@ -43,3 +43,31 @@ Como criar uma retroalimentação dos dados do produto se a escalabilidade come�
 - **Cansaço de leitura:** escolher como mostrar o volume de texto gerado que ninguém lê, e o custo disso para o time.
 - **Retroalimentação:** desenhar o ciclo que leva o que se aprende no uso da IA de volta para o contexto do produto quando muitas pessoas evoluem o produto ao mesmo tempo.
 - **Ligação com o protótipo:** relacionar cada pergunta com o que o protótipo já mostra (origem do texto, causa da falha, regras e cérebro) e com o que ainda falta.
+
+## 8. Premissas fundamentadas
+
+Cada hipótese vira premissa em três partes: como o autor chegou nela, o que a literatura sustenta (evidência direta) e o que ainda é inferência ou falta pesquisar. Onde não houver pesquisa diretamente relacionada, a base é uma revisão bibliográfica de áreas próximas, marcada como inferência.
+
+### H1. Sem contexto "limpo", a IA continua entregando o que o usuário espera
+
+**Como o autor chegou nela.** No dia a dia do setor elétrico brasileiro, em comercialização e em distribuição, as respostas a pesquisas profundas vêm com o ar de que a IA quer responder a todo custo e dar logo uma solução para tudo, mesmo quando o assunto pede um discovery maior. Somado à fadiga humana de ler e raciocinar sobre textos longos, quem desenvolve ou pilota a IA vai só aceitando: o famoso "next, next, finish".
+
+**O que a literatura sustenta (evidência direta).**
+
+1. *A IA tende a responder em vez de admitir incerteza.* O treino e a avaliação dos modelos premiam o chute em vez de "não sei": os modelos são otimizados para ir bem em provas, e chutar sob incerteza aumenta a nota (Kalai et al., 2025).
+2. *A IA tende a dizer o que o usuário quer ouvir.* A bajulação (sycophancy) é um comportamento geral dos assistentes de IA, puxado em parte pelo fato de as avaliações humanas premiarem respostas que concordam com o usuário (Sharma et al., 2023).
+3. *Quem recebe tende a aceitar sem checar.* O viés de automação gera erros de omissão e de ação quando o apoio automatizado é imperfeito, aparece em iniciantes e em especialistas, não é evitado por treino ou instrução, e a complacência cresce quando a pessoa divide a atenção entre várias tarefas (Parasuraman e Manzey, 2010). Em 319 profissionais do conhecimento, mais confiança na IA generativa veio com menos pensamento crítico, e o trabalho mudou de produzir para verificar e integrar respostas da IA (Lee et al., 2025).
+4. *O texto gerado cansa e custa.* Em 1.150 trabalhadores de escritório nos EUA, 40% receberam no último mês conteúdo de IA que parece bem acabado mas não tem substância ("workslop"), e cada caso tomou em média 1h56 para resolver (Stanford Social Media Lab e BetterUp Labs, publicado na Harvard Business Review, set/2025).
+
+**O que ainda é inferência ou falta pesquisar.**
+
+- Não foi encontrada pesquisa sobre esse comportamento no setor elétrico brasileiro (comercialização e distribuição). A premissa para esse nicho vem da revisão acima, de áreas próximas, e precisa de evidência própria, por exemplo casos registrados em que a resposta da IA pulou o discovery.
+- A ligação entre "contexto limpo" e menos bajulação ou chute é inferência: as fontes mostram o comportamento, não ainda o efeito de limpar o contexto.
+
+**Referências.**
+
+- Kalai, A. T.; Nachum, O.; Vempala, S. S.; Zhang, E. *Why Language Models Hallucinate*. arXiv:2509.04664, 2025. https://arxiv.org/abs/2509.04664
+- Sharma, M. et al. *Towards Understanding Sycophancy in Language Models*. arXiv:2310.13548, 2023. https://arxiv.org/abs/2310.13548
+- Parasuraman, R.; Manzey, D. H. *Complacency and Bias in Human Use of Automation: An Attentional Integration*. Human Factors, 52(3), 381–410, 2010. https://journals.sagepub.com/doi/10.1177/0018720810376055
+- Lee, H.-P. et al. *The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers*. CHI '25, 2025.
+- Niederhoffer, K.; Hancock, J. et al. *AI-Generated "Workslop" Is Destroying Productivity*. Harvard Business Review, set/2025. Resumo conferido em https://www.axios.com/2025/09/24/ai-workslop-workplace-efficiency-study

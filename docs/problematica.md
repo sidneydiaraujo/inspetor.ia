@@ -26,7 +26,7 @@ Agora imagine isso escalado dentro de uma organização: todo mundo usa a IA na 
 
 O Jirafalis faz esse papel para a gestão de produtos e a liderança de open squads, e trabalha as dores do dia a dia mapeando a telemetria do uso da IA.
 
-Existe uma linha tênue entre hipervigilância e gestão de produto. Mas as próprias LLMs têm controle do que entra e do que sai. Trazer isso para o lado corporativo sem afetar o trabalho das pessoas é o desvio que o Jirafalis faz.
+Existe uma linha tênue entre microgestão (monitoramento excessivo) e gestão de produto. *(Na conversa original o autor disse "hipervigilância"; corrigiu depois para microgestão e monitoramento excessivo.)* Mas as próprias LLMs têm controle do que entra e do que sai. Trazer isso para o lado corporativo sem afetar o trabalho das pessoas é o desvio que o Jirafalis faz.
 
 ## 6. Questão principal
 
@@ -63,7 +63,9 @@ Termos-chave da pesquisa. Os marcados com (a confirmar) são a leitura atual das
 - **Contexto "limpo"** (a confirmar): contexto correto, atual e fiel ao produto, sem informação velha, contraditória ou sobrando.
 - **Qualidade dos dados:** quanto os dados que alimentam a IA e o processo estão corretos, completos, atuais e coerentes entre si.
 - **Telemetria do uso da IA** (a confirmar): registro de como a IA é usada no trabalho (o que entra, o que sai, quem revisou, o que virou entrega), para enxergar o processo, não para avaliar a pessoa.
-- **Hipervigilância** (a confirmar): monitoramento além do que o objetivo pede, que passa a vigiar a pessoa em vez de cuidar do produto e do processo.
+- **Microgestão / monitoramento excessivo:** acompanhar a pessoa além do que o objetivo pede, a ponto de vigiar quem faz em vez de cuidar do produto e do processo. Substitui "hipervigilância", termo que o autor corrigiu.
+- **Monitoramento eletrônico de desempenho (EPM):** uso de tecnologia para observar, registrar e analisar o trabalho das pessoas (Ravid et al., 2023).
+- **Construção unitária** (a confirmar): a menor unidade do trabalho no produto que o Jirafalis acompanha: o contexto, o discovery ou a fatia do produto, e não a pessoa que a produziu.
 - **Retroalimentação dos dados do produto** (a confirmar): ciclo em que o que se aprende no uso da IA volta para o contexto do produto, para que a próxima pessoa e a próxima resposta partam de algo melhor.
 - **Dev / contribuinte direto** (a confirmar): qualquer pessoa que contribui direto no produto (desenvolvimento, produto, qualidade, design), não só quem programa.
 - **Psicológico de demanda** (a confirmar): a pressão de entregar logo a demanda recebida, que faz a pessoa deixar de pensar em escalabilidade, negócio e no próprio usuário.
@@ -241,3 +243,36 @@ Recorte da lacuna, como inferência: não foi encontrado produto que governe o c
 - Mendes, L.; Cerdeiral, C.; Santos, G. *Documentation Technical Debt: A Qualitative Study in a Software Development Organization*. SBES 2019. https://sol.sbc.org.br/index.php/sbes/article/view/9365
 - Swimm. *Continuous documentation through continuous integration*. https://swimm.io/blog/continuous-documentation-through-continuous-integration-with-swimm
 - Atlassian. *What is Teamwork Graph*. https://developer.atlassian.com/platform/teamwork-graph/what-is-teamwork-graph/ e *How Atlassian connects your organizational memory across tools, teams, and decisions*, 07/07/2026. https://www.atlassian.com/blog/company-news/closing-the-ai-context-gap
+
+### H5. Medir o uso da IA sem cair em microgestão: medir a construção, não a pessoa
+
+**Como o autor chegou nela.** O autor corrigiu o termo: não é hipervigilância, é algo mais próximo de microgestão e monitoramento excessivo. É algo que o próprio Jirafalis quer desviar e pode ser um calo no sapato. Monitorar uso é o que o investidor quer ver, mas, no caso do Jirafalis, o alvo parece ser o dev e não é: é a construção unitária do contexto, do discovery, da fatia do produto.
+
+**Princípio de design proposto (palavras do autor).** O Jirafalis monitora a construção unitária do contexto, do discovery e da fatia do produto, não a pessoa.
+
+**O que a literatura sustenta (evidência direta).**
+
+1. *Monitorar pessoas não melhora o desempenho e aumenta o estresse.* Uma meta-análise com 94 amostras e 23.461 pessoas não achou evidência de que o monitoramento eletrônico de desempenho melhore o trabalho; a presença do monitoramento veio associada a mais estresse, e monitoramento mais invasivo, a ainda mais estresse. Transparência sobre o monitoramento melhorou atitudes como satisfação e percepção de justiça, mas não o desempenho (Ravid et al., 2023).
+2. *Ser observado pode esconder as melhorias.* Numa fábrica, proteger as linhas de produção da observação constante aumentou a produtividade: com menos exposição, os trabalhadores testavam melhorias antes de mostrá-las, em vez de escondê-las dos gestores (Bernstein, 2012).
+3. *Métricas de desenvolvimento devem ser de time e de sistema, não de indivíduo.* O SPACE recomenda reportar só resultados anônimos e agregados de time ou grupo, nunca usar métricas de atividade isoladas para premiar ou punir pessoas, e combinar pelo menos três dimensões; métricas únicas convidam a manipulação (Forsgren et al., 2021). O DORA define suas métricas no nível da aplicação ou do serviço e alerta que metas impostas aumentam a chance de os times "jogarem" com os números (DORA, guia das métricas).
+
+**Pesquisas e normas brasileiras.**
+
+- *Norma:* a LGPD exige que o tratamento de dados pessoais tenha finalidade legítima, específica e informada ao titular, fique limitado ao mínimo necessário e seja transparente (Lei 13.709/2018, art. 6º, I, III e VI). A telemetria do uso de IA que envolva dados de pessoas precisa seguir esses princípios.
+- *Área próxima:* um ensaio teórico da UFF descreve como plataformas de trabalho qualificado (incluindo devs freelancers) disciplinam pelo algoritmo, com recompensas e punições, e como as pessoas se ajustam antecipadamente por não enxergarem como o algoritmo funciona (Oliveira e Britto, Economia e Sociedade, 2023). Não traz dados próprios.
+- Não foi encontrada pesquisa brasileira empírica sobre monitoramento do uso de IA em times de software.
+
+**O que ainda é inferência ou falta pesquisar.**
+
+- **Ponto crítico:** a meta-análise comparou monitoramento voltado à tarefa e voltado à pessoa e não achou diferença significativa no estresse; o monitoramento da pessoa só mostrou tendência a efeitos maiores, sobretudo na sensação de invasão de privacidade (Ravid et al., 2023). Ou seja, medir o artefato, e não a pessoa, não garante sozinho que as pessoas não se sintam vigiadas, principalmente se cada artefato puder ser ligado a quem o fez. O princípio do Jirafalis precisa vir junto com transparência, agregação e finalidade clara.
+- A tensão entre o que o investidor quer ver (métricas de uso) e não monitorar pessoas não tem estudo encontrado; é uma decisão de produto a registrar.
+- Não foi verificado se existem produtos que medem a construção do contexto em vez da pessoa; DORA e SPACE mostram que o princípio existe em frameworks de medição, não em ferramentas de IA.
+
+**Referências.**
+
+- Ravid, D. M.; White, J. C.; Tomczak, D. L.; Miles, A. F.; Behrend, T. S. *A meta-analysis of the effects of electronic performance monitoring on work outcomes*. Personnel Psychology, 76, 5–40, 2023.
+- Bernstein, E. S. *The Transparency Paradox: A Role for Privacy in Organizational Learning and Operational Control*. Administrative Science Quarterly, 2012. Resumo conferido em https://www.library.hbs.edu/working-knowledge/hiding-from-managers-can-increase-your-productivity
+- Forsgren, N.; Storey, M.-A.; Maddila, C.; Zimmermann, T.; Houck, B.; Butler, J. *The SPACE of Developer Productivity*. ACM Queue, 19(1), 2021. https://queue.acm.org/detail.cfm?id=3454124
+- DORA. *DORA's software delivery performance metrics*. https://dora.dev/guides/dora-metrics/
+- Brasil. *Lei nº 13.709, de 14 de agosto de 2018 (LGPD)*, art. 6º. https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13709compilado.htm
+- Oliveira, H. P. S.; Britto, J. N. P. *Gerenciamento e disciplina algorítmica: uma análise focalizada em plataformas de emprego de elevada qualificação*. Economia e Sociedade, 32(3), 633–667, 2023. https://www.scielo.br/j/ecos/a/JwkkRFjK6Swmpz4YWDBVrJP/

@@ -59,6 +59,13 @@ Cada hipótese vira premissa em três partes: como o autor chegou nela, o que a 
 3. *Quem recebe tende a aceitar sem checar.* O viés de automação gera erros de omissão e de ação quando o apoio automatizado é imperfeito, aparece em iniciantes e em especialistas, não é evitado por treino ou instrução, e a complacência cresce quando a pessoa divide a atenção entre várias tarefas (Parasuraman e Manzey, 2010). Em 319 profissionais do conhecimento, mais confiança na IA generativa veio com menos pensamento crítico, e o trabalho mudou de produzir para verificar e integrar respostas da IA (Lee et al., 2025).
 4. *O texto gerado cansa e custa.* Em 1.150 trabalhadores de escritório nos EUA, 40% receberam no último mês conteúdo de IA que parece bem acabado mas não tem substância ("workslop"), e cada caso tomou em média 1h56 para resolver (Stanford Social Media Lab e BetterUp Labs, publicado na Harvard Business Review, set/2025).
 
+**Pesquisas brasileiras.**
+
+- *Evidência direta:* uma dissertação de mestrado da FGV EAESP (Carvalho, 2023), com survey e modelagem de equações estruturais, mostra que o nível de automação da IA aumenta a confiança nela, e essa confiança leva à dependência do usuário e à erosão de habilidades profissionais. O texto completo está sob embargo até 2029; aqui vale só o resumo.
+- *Revisão próxima:* um editorial nos Arquivos Brasileiros de Cardiologia (Bittencourt, 2025) define viés de automação e complacência, observa que sistemas mais precisos podem aumentar a dependência, que o risco cresce em tarefas complexas e que o uso amplo de chatbots de IA generativa pode aumentar a dependência de ferramentas imperfeitas. É opinião fundamentada, não estudo empírico, e é da medicina.
+- *Desenvolvimento de software no Brasil:* os estudos do SBQS 2025 achados (UFPI e UFRJ) tratam de produtividade e de lições aprendidas com IA generativa, sem resultado sobre confiança excessiva ou revisão. Há um artigo do SBES 2026 sobre ferramentas de IA na experiência de desenvolvedores de uma fintech brasileira que ainda não foi possível abrir.
+- Não foi encontrada pesquisa brasileira sobre a IA "responder a todo custo" (chute e bajulação), nem sobre o setor elétrico.
+
 **O que ainda é inferência ou falta pesquisar.**
 
 - Não foi encontrada pesquisa sobre esse comportamento no setor elétrico brasileiro (comercialização e distribuição). A premissa para esse nicho vem da revisão acima, de áreas próximas, e precisa de evidência própria, por exemplo casos registrados em que a resposta da IA pulou o discovery.
@@ -70,4 +77,6 @@ Cada hipótese vira premissa em três partes: como o autor chegou nela, o que a 
 - Sharma, M. et al. *Towards Understanding Sycophancy in Language Models*. arXiv:2310.13548, 2023. https://arxiv.org/abs/2310.13548
 - Parasuraman, R.; Manzey, D. H. *Complacency and Bias in Human Use of Automation: An Attentional Integration*. Human Factors, 52(3), 381–410, 2010. https://journals.sagepub.com/doi/10.1177/0018720810376055
 - Lee, H.-P. et al. *The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers*. CHI '25, 2025.
+- Carvalho, E. C. *How critical is artificial intelligence deployment: user dependency and the erosion of human skills*. Dissertação de mestrado, FGV EAESP, 2023. https://bdtd.ibict.br/vufind/Record/FGV_7b66afd053c22c16e8aa9a10ba981cac
+- Bittencourt, M. S. *Você Vai Avisá-los Quando Estiverem Errados? Viés de Automação e Inteligência Artificial na Medicina*. Arquivos Brasileiros de Cardiologia, 122(5), e20250300, 2025. https://www.scielo.br/j/abc/a/WJDWpS78653m9YqZPvdmwkG/
 - Niederhoffer, K.; Hancock, J. et al. *AI-Generated "Workslop" Is Destroying Productivity*. Harvard Business Review, set/2025. Resumo conferido em https://www.axios.com/2025/09/24/ai-workslop-workplace-efficiency-study

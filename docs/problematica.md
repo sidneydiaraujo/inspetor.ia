@@ -44,13 +44,37 @@ Como criar uma retroalimentação dos dados do produto se a escalabilidade come�
 - **Retroalimentação:** desenhar o ciclo que leva o que se aprende no uso da IA de volta para o contexto do produto quando muitas pessoas evoluem o produto ao mesmo tempo.
 - **Ligação com o protótipo:** relacionar cada pergunta com o que o protótipo já mostra (origem do texto, causa da falha, regras e cérebro) e com o que ainda falta.
 
+## Glossário
+
+Termos-chave da pesquisa. Os marcados com (a confirmar) são a leitura atual das palavras do autor e esperam a definição dele.
+
+- **Open squad / time opensquad** (a confirmar): time de produto que evolui o mesmo produto com várias pessoas usando IA, cada uma com o próprio contexto e as próprias ferramentas.
+- **Contexto:** tudo o que a IA recebe junto com o pedido para responder: instruções, documentos, histórico da conversa, código e dados do produto.
+- **Contexto "limpo"** (a confirmar): contexto correto, atual e fiel ao produto, sem informação velha, contraditória ou sobrando.
+- **Qualidade dos dados:** quanto os dados que alimentam a IA e o processo estão corretos, completos, atuais e coerentes entre si.
+- **Telemetria do uso da IA** (a confirmar): registro de como a IA é usada no trabalho (o que entra, o que sai, quem revisou, o que virou entrega), para enxergar o processo, não para avaliar a pessoa.
+- **Hipervigilância** (a confirmar): monitoramento além do que o objetivo pede, que passa a vigiar a pessoa em vez de cuidar do produto e do processo.
+- **Retroalimentação dos dados do produto** (a confirmar): ciclo em que o que se aprende no uso da IA volta para o contexto do produto, para que a próxima pessoa e a próxima resposta partam de algo melhor.
+- **Discovery:** etapa de investigar o problema antes de propor solução.
+- **Viés de automação:** tendência de dar mais peso ao que a máquina diz do que a outras informações, inclusive ao próprio julgamento (Parasuraman e Manzey, 2010).
+- **Complacência com automação:** confiança excessiva que reduz a vigilância e leva a aceitar o resultado sem checar.
+- **Bajulação (sycophancy):** tendência do modelo de dizer o que o usuário quer ouvir em vez do que é verdadeiro (Sharma et al., 2023).
+- **Alucinação:** resposta plausível e errada que o modelo apresenta como fato; parte dela vem de o modelo chutar em vez de admitir incerteza (Kalai et al., 2025).
+- **Workslop:** conteúdo gerado por IA que parece bem acabado mas não tem substância, e passa o trabalho de corrigir para quem recebe.
+- **Hipótese:** afirmação que o autor acredita ser verdadeira e ainda precisa de base.
+- **Premissa fundamentada:** hipótese sustentada por evidência citada, com os limites declarados.
+- **Evidência direta:** pesquisa que estudou exatamente o fenômeno da afirmação.
+- **Inferência por proximidade:** quando a base vem de área vizinha (outra profissão, outro país, outra tecnologia) e é aplicada ao caso por analogia.
+
 ## 8. Premissas fundamentadas
 
 Cada hipótese vira premissa em três partes: como o autor chegou nela, o que a literatura sustenta (evidência direta) e o que ainda é inferência ou falta pesquisar. Onde não houver pesquisa diretamente relacionada, a base é uma revisão bibliográfica de áreas próximas, marcada como inferência.
 
 ### H1. Sem contexto "limpo", a IA continua entregando o que o usuário espera
 
-**Como o autor chegou nela.** No dia a dia do setor elétrico brasileiro, em comercialização e em distribuição, as respostas a pesquisas profundas vêm com o ar de que a IA quer responder a todo custo e dar logo uma solução para tudo, mesmo quando o assunto pede um discovery maior. Somado à fadiga humana de ler e raciocinar sobre textos longos, quem desenvolve ou pilota a IA vai só aceitando: o famoso "next, next, finish".
+**Como o autor chegou nela.** Na experiência com squads de desenvolvimento, as respostas a pesquisas profundas vêm com o ar de que a IA quer responder a todo custo e dar logo uma solução para tudo, mesmo quando o assunto pede um discovery maior. Somado à fadiga humana de ler e raciocinar sobre textos longos, quem desenvolve ou pilota a IA vai só aceitando: o famoso "next, next, finish".
+
+*Caso ilustrativo, não recorte da pesquisa:* o autor observou isso no último trabalho dele com squads de desenvolvimento de software para o setor elétrico brasileiro (comercialização e distribuição). O setor é só o exemplo de onde a observação nasceu; a hipótese vale para squads que usam IA em geral.
 
 **O que a literatura sustenta (evidência direta).**
 
@@ -64,11 +88,13 @@ Cada hipótese vira premissa em três partes: como o autor chegou nela, o que a 
 - *Evidência direta:* uma dissertação de mestrado da FGV EAESP (Carvalho, 2023), com survey e modelagem de equações estruturais, mostra que o nível de automação da IA aumenta a confiança nela, e essa confiança leva à dependência do usuário e à erosão de habilidades profissionais. O texto completo está sob embargo até 2029; aqui vale só o resumo.
 - *Revisão próxima:* um editorial nos Arquivos Brasileiros de Cardiologia (Bittencourt, 2025) define viés de automação e complacência, observa que sistemas mais precisos podem aumentar a dependência, que o risco cresce em tarefas complexas e que o uso amplo de chatbots de IA generativa pode aumentar a dependência de ferramentas imperfeitas. É opinião fundamentada, não estudo empírico, e é da medicina.
 - *Desenvolvimento de software no Brasil:* os estudos do SBQS 2025 achados (UFPI e UFRJ) tratam de produtividade e de lições aprendidas com IA generativa, sem resultado sobre confiança excessiva ou revisão. Há um artigo do SBES 2026 sobre ferramentas de IA na experiência de desenvolvedores de uma fintech brasileira que ainda não foi possível abrir.
-- Não foi encontrada pesquisa brasileira sobre a IA "responder a todo custo" (chute e bajulação), nem sobre o setor elétrico.
+- Não foi encontrada pesquisa brasileira sobre a IA "responder a todo custo" (chute e bajulação).
 
 **O que ainda é inferência ou falta pesquisar.**
 
-- Não foi encontrada pesquisa sobre esse comportamento no setor elétrico brasileiro (comercialização e distribuição). A premissa para esse nicho vem da revisão acima, de áreas próximas, e precisa de evidência própria, por exemplo casos registrados em que a resposta da IA pulou o discovery.
+- A observação do autor em squads é evidência de experiência, não sistemática. Para virar dado, precisa de casos registrados, por exemplo itens em que a resposta da IA pulou o discovery e o time aceitou sem revisão.
+- Parte das fontes não é de desenvolvimento de software: viés de automação vem da aviação e da medicina, e o "workslop" vem de trabalho de escritório nos EUA. Aplicá-las a squads é inferência por proximidade.
+- O estudo do "workslop" é um survey autorrelatado, divulgado em revista de negócios, não em periódico com revisão por pares.
 - A ligação entre "contexto limpo" e menos bajulação ou chute é inferência: as fontes mostram o comportamento, não ainda o efeito de limpar o contexto.
 
 **Referências.**

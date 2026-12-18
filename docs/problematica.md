@@ -55,6 +55,11 @@ Termos-chave da pesquisa. Os marcados com (a confirmar) são a leitura atual das
 - **Telemetria do uso da IA** (a confirmar): registro de como a IA é usada no trabalho (o que entra, o que sai, quem revisou, o que virou entrega), para enxergar o processo, não para avaliar a pessoa.
 - **Hipervigilância** (a confirmar): monitoramento além do que o objetivo pede, que passa a vigiar a pessoa em vez de cuidar do produto e do processo.
 - **Retroalimentação dos dados do produto** (a confirmar): ciclo em que o que se aprende no uso da IA volta para o contexto do produto, para que a próxima pessoa e a próxima resposta partam de algo melhor.
+- **Dev / contribuinte direto** (a confirmar): qualquer pessoa que contribui direto no produto (desenvolvimento, produto, qualidade, design), não só quem programa.
+- **Psicológico de demanda** (a confirmar): a pressão de entregar logo a demanda recebida, que faz a pessoa deixar de pensar em escalabilidade, negócio e no próprio usuário.
+- **Controle de valor real** (a confirmar): acompanhar se a entrega gerou valor de fato para o produto, o negócio e o usuário, e não só se a demanda foi fechada.
+- **Shadow AI / BYOAI:** uso de ferramentas de IA que a empresa não forneceu ou não autorizou ("bring your own AI").
+- **Não determinismo:** o mesmo pedido, feito de novo ao mesmo modelo, pode gerar respostas diferentes.
 - **Discovery:** etapa de investigar o problema antes de propor solução.
 - **Viés de automação:** tendência de dar mais peso ao que a máquina diz do que a outras informações, inclusive ao próprio julgamento (Parasuraman e Manzey, 2010).
 - **Complacência com automação:** confiança excessiva que reduz a vigilância e leva a aceitar o resultado sem checar.
@@ -106,3 +111,41 @@ Cada hipótese vira premissa em três partes: como o autor chegou nela, o que a 
 - Carvalho, E. C. *How critical is artificial intelligence deployment: user dependency and the erosion of human skills*. Dissertação de mestrado, FGV EAESP, 2023. https://bdtd.ibict.br/vufind/Record/FGV_7b66afd053c22c16e8aa9a10ba981cac
 - Bittencourt, M. S. *Você Vai Avisá-los Quando Estiverem Errados? Viés de Automação e Inteligência Artificial na Medicina*. Arquivos Brasileiros de Cardiologia, 122(5), e20250300, 2025. https://www.scielo.br/j/abc/a/WJDWpS78653m9YqZPvdmwkG/
 - Niederhoffer, K.; Hancock, J. et al. *AI-Generated "Workslop" Is Destroying Productivity*. Harvard Business Review, set/2025. Resumo conferido em https://www.axios.com/2025/09/24/ai-workslop-workplace-efficiency-study
+
+### H2. Cada um usa a IA na própria máquina e "acha" que entregou valor
+
+**Como o autor chegou nela.** Empresas que adotam ferramentas de telemetria observam pouco sobre o conteúdo que a pessoa trata com a IA. Se a mesma demanda vai para dois devs, a chance de sair dois mundos é muito grande, e os dois podem não pensar em escalabilidade, negócio e no próprio usuário, porque preferem entregar logo. Há uma linha tênue entre o psicológico de demanda e o controle de valor real. Existem várias etapas de avaliação (PO, PM, stakeholders, reviews, homologação, demonstração), mas ainda assim algo pode passar. E, sem uma política de repositório compartilhado, o que foi produzido com a IA fica na máquina do dev; mesmo quando o código vai para um repositório no fim do desenvolvimento e há o aceite, muito provavelmente esse conteúdo não é retroalimentado.
+
+**O que a literatura sustenta (evidência direta).**
+
+1. *O uso acontece fora do que a empresa enxerga.* Em 31 mil pessoas de 31 países, 75% dos profissionais do conhecimento usam IA no trabalho e 78% desses levam as próprias ferramentas (Microsoft e LinkedIn, Work Trend Index, 2024).
+2. *A telemetria disponível mede uso, não conteúdo.* As métricas oficiais do GitHub Copilot cobrem adoção, engajamento, taxa de aceite de sugestões, linhas sugeridas, adicionadas ou removidas e o ciclo dos pull requests. A documentação não lista o conteúdo dos pedidos e das respostas entre as métricas e avisa que elas não são um registro completo da atividade (GitHub Docs, consultado em dez/2026).
+3. *A mesma demanda pode gerar resultados diferentes.* Em 829 problemas de geração de código, o mesmo pedido repetido ao ChatGPT não gerou nenhuma saída igual em 47% a 76% das tarefas, conforme a base; temperatura zero reduz, mas não elimina a variação (Ouyang et al., 2023).
+4. *A sensação de valor não bate com o resultado.* Em 16 devs experientes e 246 tarefas reais, quem usou IA levou 19% mais tempo, mas depois acreditou ter sido 20% mais rápido (METR, 2025). Mais adoção de IA veio associada a queda estimada de 1,5% na vazão de entrega e de 7,2% na estabilidade (DORA, Google Cloud, 2024).
+5. *A pressa aparece no código.* Dados da GitClear mostram duplicação de blocos de código subindo 81% desde 2023 e o código movido (sinal de refatoração) caindo de 21% das linhas alteradas em 2022 para 3,8% em 2026 (relatado por The New Stack).
+6. *O conhecimento fica com o indivíduo.* Em entrevistas com 11 devs de 8 países, o uso de IA generativa era principalmente pessoal, com integração mínima aos processos do time, e substituía a conversa com colegas; os autores recomendam documentar prompts que funcionam e revisar respostas da IA antes de irem para repositórios de conhecimento (Kirchner et al., 2025).
+7. *Etapas de revisão não bastam sozinhas.* O viés de automação aparece também em especialistas e equipes e não é evitado por treino (ver H1, Parasuraman e Manzey, 2010).
+
+**Pesquisas brasileiras.**
+
+- No recorte brasileiro do *Future of Professionals 2026* (Thomson Reuters), 38% dos profissionais das áreas jurídica e de auditoria de risco usam ferramentas de IA que a empresa não forneceu nem autorizou. Fonte secundária (matéria da Mundo RH, jul/2026), sem tamanho de amostra informado e fora de desenvolvimento de software.
+- Não foi encontrada pesquisa acadêmica brasileira sobre o conhecimento gerado com IA ficar na máquina de cada pessoa, nem sobre variação de resultado entre devs que recebem a mesma demanda.
+
+**O que ainda é inferência ou falta pesquisar.**
+
+- A variação "entre dois devs" é inferência: Ouyang et al. mostram variação com o mesmo pedido; com pessoas, contextos e pedidos diferentes, a variação tende a ser maior, mas isso não foi medido.
+- A documentação do GitHub não afirma que o conteúdo fica de fora; ela só não o lista. Outras ferramentas de telemetria não foram verificadas.
+- O dado da GitClear chegou por matéria de terceiros, sem a metodologia; o METR avisa que o estudo de 2025 está desatualizado; o Kirchner et al. é qualitativo, com 11 pessoas.
+- Não foi encontrado estudo sobre a falta de retroalimentação depois do aceite (o conteúdo gerado com IA que não volta para o contexto do produto). Esta é a lacuna que o Jirafalis se propõe a tratar e um ponto a investigar com dados próprios.
+- A linha entre "psicológico de demanda" e "controle de valor real" ainda não tem base; é candidata à revisão bibliográfica sobre pressão por entrega e métricas de valor.
+
+**Referências.**
+
+- Microsoft e LinkedIn. *2024 Work Trend Index Annual Report*, 08/05/2024. https://blogs.microsoft.com/blog/2024/05/08/microsoft-and-linkedin-release-the-2024-work-trend-index-on-the-state-of-ai-at-work/
+- GitHub. *About Copilot usage metrics*. GitHub Docs. https://docs.github.com/en/copilot/concepts/copilot-usage-metrics/copilot-metrics
+- Ouyang, S.; Zhang, J. M.; Harman, M.; Wang, M. *An Empirical Study of the Non-determinism of ChatGPT in Code Generation*. ACM, DOI 10.1145/3697010 (arXiv:2308.02828, 2023). https://arxiv.org/abs/2308.02828
+- Becker, J.; Rush, N.; Barnes, B.; Rein, D. *Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity*. METR, 10/07/2025. https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/
+- Google Cloud. *Announcing the 2024 DORA report*, 22/10/2024. https://cloud.google.com/blog/products/devops-sre/announcing-the-2024-dora-report
+- GitClear, dados relatados em *AI coding duplication rose*. The New Stack. https://thenewstack.io/ai-coding-duplication-rose/
+- Kirchner, K.; Bolisani, E.; Kassaneh, T. C.; Scarso, E.; Taraghi, N. *Generative AI Meets Knowledge Management: Insights From Software Development Practices*. Knowledge and Process Management, 2025. DOI 10.1002/kpm.70004
+- Mundo RH. *38% dos profissionais usam IA sem aval da empresa*, jul/2026 (sobre o Future of Professionals 2026, Thomson Reuters). https://mundorh.com.br/38-dos-profissionais-usam-ia-sem-aval-da-empresa/
